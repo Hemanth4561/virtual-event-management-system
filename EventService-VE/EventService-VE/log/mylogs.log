@@ -1,0 +1,120 @@
+[INFO ] 07-06-2025 10:59:33.927 pm [http-nio-8083-exec-3]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events: {}
+[INFO ] 07-06-2025 11:00:00.940 pm [File Watcher]  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 07-06-2025 11:00:00.942 pm [Thread-7]  o.s.c.n.e.serviceregistry.EurekaServiceRegistry - Unregistering application EVENTSERVICE-VE with eureka with status DOWN
+[INFO ] 07-06-2025 11:00:00.942 pm [Thread-7]  com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1749317400942, current=DOWN, previous=UP]
+[INFO ] 07-06-2025 11:00:00.942 pm [DiscoveryClient-InstanceInfoReplicator-%d]  com.netflix.discovery.DiscoveryClient - DiscoveryClient_EVENTSERVICE-VE/LIN-5CD138MC53.corp.capgemini.com:EventService-VE:8083: registering service...
+[INFO ] 07-06-2025 11:00:00.943 pm [Thread-7]  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 07-06-2025 11:00:00.944 pm [tomcat-shutdown]  org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8083"]
+[INFO ] 07-06-2025 11:00:00.948 pm [tomcat-shutdown]  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 07-06-2025 11:00:00.948 pm [Thread-7]  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8083"]
+[INFO ] 07-06-2025 11:00:00.953 pm [DiscoveryClient-InstanceInfoReplicator-%d]  com.netflix.discovery.DiscoveryClient - DiscoveryClient_EVENTSERVICE-VE/LIN-5CD138MC53.corp.capgemini.com:EventService-VE:8083 - registration status: 204
+[INFO ] 07-06-2025 11:00:00.954 pm [Thread-7]  o.s.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+[INFO ] 07-06-2025 11:00:00.955 pm [Thread-7]  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+[INFO ] 07-06-2025 11:00:00.961 pm [Thread-7]  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+[INFO ] 07-06-2025 11:00:00.963 pm [Thread-7]  com.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+[INFO ] 07-06-2025 11:00:03.966 pm [Thread-7]  com.netflix.discovery.DiscoveryClient - Unregistering ...
+[WARN ] 07-06-2025 11:00:03.966 pm [DiscoveryClient-%d]  com.netflix.discovery.TimedSupervisorTask - task supervisor shutting down, can't accept the task
+[INFO ] 07-06-2025 11:00:03.971 pm [Thread-7]  com.netflix.discovery.DiscoveryClient - DiscoveryClient_EVENTSERVICE-VE/LIN-5CD138MC53.corp.capgemini.com:EventService-VE:8083 - deregister  status: 200
+[INFO ] 07-06-2025 11:00:03.972 pm [Thread-7]  com.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+[INFO ] 09-06-2025 10:09:59.561 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 2
+[INFO ] 09-06-2025 10:32:25.003 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 09-06-2025 02:18:42.474 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 2
+[INFO ] 09-06-2025 02:19:01.403 pm [http-nio-8083-exec-2]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 2
+[INFO ] 10-06-2025 11:24:19.766 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 4
+[INFO ] 10-06-2025 11:47:38.890 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events: {}
+[INFO ] 10-06-2025 11:49:17.436 am [http-nio-8083-exec-5]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 4
+[INFO ] 17-06-2025 01:26:59.420 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events: {}
+[INFO ] 17-06-2025 01:27:29.096 pm [http-nio-8083-exec-2]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events: {}
+[INFO ] 17-06-2025 01:27:32.288 pm [http-nio-8083-exec-3]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events: {}
+[INFO ] 17-06-2025 01:27:45.346 pm [http-nio-8083-exec-4]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events: {}
+[INFO ] 17-06-2025 01:41:06.694 pm [http-nio-8083-exec-2]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 4
+[INFO ] 17-06-2025 01:49:58.939 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 3
+[INFO ] 17-06-2025 01:57:03.210 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 3
+[INFO ] 17-06-2025 02:33:25.260 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 3
+[INFO ] 17-06-2025 02:33:52.349 pm [http-nio-8083-exec-2]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1000
+[WARN ] 17-06-2025 02:33:52.357 pm [http-nio-8083-exec-2]  c.ve.eventservice.exception.GlobalExceptionHandler - Event not found exception occurred : Event not found
+[INFO ] 17-06-2025 03:00:15.956 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 5
+[ERROR] 17-06-2025 03:05:35.143 pm [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:06:55.635 pm [http-nio-8083-exec-2]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:06:56.828 pm [http-nio-8083-exec-3]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:06:57.944 pm [http-nio-8083-exec-4]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:06:59.134 pm [http-nio-8083-exec-5]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:07:01.114 pm [http-nio-8083-exec-6]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:07:02.589 pm [http-nio-8083-exec-7]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:07:03.930 pm [http-nio-8083-exec-8]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:07:05.166 pm [http-nio-8083-exec-9]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:07:06.477 pm [http-nio-8083-exec-10]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:07:07.863 pm [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:10:04.351 pm [http-nio-8083-exec-2]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:10:05.661 pm [http-nio-8083-exec-3]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:10:06.749 pm [http-nio-8083-exec-4]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:10:07.927 pm [http-nio-8083-exec-5]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:10:08.998 pm [http-nio-8083-exec-6]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:10:09.924 pm [http-nio-8083-exec-7]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:10:10.922 pm [http-nio-8083-exec-8]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:10:12.784 pm [http-nio-8083-exec-9]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:11:06.392 pm [http-nio-8083-exec-10]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:11:08.471 pm [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:11:10.347 pm [http-nio-8083-exec-2]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:11:12.623 pm [http-nio-8083-exec-3]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:11:15.219 pm [http-nio-8083-exec-4]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:11:17.267 pm [http-nio-8083-exec-5]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:06.655 pm [http-nio-8083-exec-6]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:08.028 pm [http-nio-8083-exec-7]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:10.502 pm [http-nio-8083-exec-8]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:13.067 pm [http-nio-8083-exec-9]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:15.750 pm [http-nio-8083-exec-10]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:18.564 pm [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:21.053 pm [http-nio-8083-exec-2]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:23.848 pm [http-nio-8083-exec-3]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:26.129 pm [http-nio-8083-exec-4]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:28.681 pm [http-nio-8083-exec-5]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 03:14:31.039 pm [http-nio-8083-exec-6]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 04:21:11.592 pm [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[ERROR] 17-06-2025 09:53:15.310 pm [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[INFO ] 17-06-2025 10:15:10.347 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 5
+[INFO ] 17-06-2025 10:27:08.370 pm [http-nio-8083-exec-3]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 5
+[INFO ] 17-06-2025 10:37:01.463 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 5
+[INFO ] 17-06-2025 10:46:48.754 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 5
+[INFO ] 17-06-2025 10:48:47.976 pm [http-nio-8083-exec-3]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 4
+[INFO ] 17-06-2025 10:58:06.083 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 7
+[WARN ] 17-06-2025 10:58:06.291 pm [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Event not found exception occurred : Event not found
+[INFO ] 18-06-2025 10:15:42.702 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 7
+[WARN ] 18-06-2025 10:15:42.848 am [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Event not found exception occurred : Event not found
+[INFO ] 18-06-2025 10:17:57.998 am [http-nio-8083-exec-5]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events: {}
+[INFO ] 18-06-2025 10:22:10.000 am [http-nio-8083-exec-4]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 10:23:17.294 am [http-nio-8083-exec-7]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events by organizer: 1
+[ERROR] 18-06-2025 10:26:47.467 am [http-nio-8083-exec-9]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[INFO ] 18-06-2025 10:29:31.972 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Event is created with : null
+[INFO ] 18-06-2025 10:30:07.800 am [http-nio-8083-exec-3]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 10:31:47.617 am [http-nio-8083-exec-5]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events by organizer: 1
+[INFO ] 18-06-2025 10:31:54.997 am [http-nio-8083-exec-6]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events by organizer: 3
+[INFO ] 18-06-2025 10:32:01.657 am [http-nio-8083-exec-7]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events by organizer: 6
+[ERROR] 18-06-2025 10:32:01.662 am [http-nio-8083-exec-7]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[INFO ] 18-06-2025 10:32:08.534 am [http-nio-8083-exec-8]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events by organizer: 1
+[INFO ] 18-06-2025 10:32:25.286 am [http-nio-8083-exec-9]  com.ve.eventservice.service.EventServiceImpl - Fetching the all the events by organizer: 4
+[INFO ] 18-06-2025 10:32:59.922 am [http-nio-8083-exec-10]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 4
+[INFO ] 18-06-2025 10:44:13.815 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 5
+[INFO ] 18-06-2025 10:49:55.099 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 10:54:41.139 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 10:55:00.681 am [http-nio-8083-exec-2]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 10:59:46.539 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 11:37:13.982 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 11:43:11.549 am [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 12:12:20.629 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 12:20:30.765 pm [http-nio-8083-exec-2]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 12:31:46.878 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 12:44:08.826 pm [http-nio-8083-exec-2]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 12:44:10.016 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 12:53:19.156 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 01:52:50.640 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[ERROR] 18-06-2025 02:08:27.945 pm [http-nio-8083-exec-1]  c.ve.eventservice.exception.GlobalExceptionHandler - Unexpected error occurred : 
+[INFO ] 18-06-2025 02:18:44.906 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 02:31:46.495 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 02:45:10.179 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 02:55:21.826 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 03:20:18.391 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 03:56:04.024 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 04:14:14.650 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 04:24:48.727 pm [http-nio-8083-exec-1]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1
+[INFO ] 18-06-2025 04:25:10.653 pm [http-nio-8083-exec-2]  com.ve.eventservice.service.EventServiceImpl - Fetching the event by id: 1

@@ -1,0 +1,69 @@
+[INFO ] 07-06-2025 09:52:43.286 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching all users
+[INFO ] 07-06-2025 09:54:21.401 pm [http-nio-8082-exec-4]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 5
+[INFO ] 07-06-2025 09:54:42.444 pm [http-nio-8082-exec-8]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 100
+[INFO ] 07-06-2025 10:17:50.727 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 1
+[INFO ] 07-06-2025 10:23:12.959 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 100
+[WARN ] 07-06-2025 10:23:12.985 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - User not found exception occurred : User not found
+[INFO ] 09-06-2025 10:09:58.011 am [http-nio-8082-exec-5]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 09-06-2025 10:32:24.948 am [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 09-06-2025 02:00:09.538 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Creating user: ganesh
+[INFO ] 09-06-2025 02:05:52.597 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching all users
+[INFO ] 09-06-2025 02:18:41.917 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 1
+[INFO ] 09-06-2025 02:19:01.389 pm [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 10-06-2025 11:24:19.329 am [http-nio-8082-exec-6]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 10-06-2025 11:45:39.046 am [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Creating user: sruthi
+[INFO ] 10-06-2025 11:46:47.353 am [http-nio-8082-exec-5]  com.ve.userservice.service.UserServiceImpl - Fetching user by username: sruthi
+[INFO ] 10-06-2025 11:49:17.396 am [http-nio-8082-exec-9]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 01:41:06.578 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:41:28.668 pm [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:45:34.691 pm [http-nio-8082-exec-6]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:47:04.953 pm [http-nio-8082-exec-8]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:47:08.549 pm [http-nio-8082-exec-9]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:47:10.232 pm [http-nio-8082-exec-10]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:47:11.853 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:47:21.201 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:49:58.148 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:52:59.620 pm [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 01:57:02.864 pm [http-nio-8082-exec-7]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 6
+[INFO ] 17-06-2025 02:33:24.637 pm [http-nio-8082-exec-9]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 02:33:52.337 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 02:36:15.239 pm [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 02:48:02.700 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Creating user: uday
+[INFO ] 17-06-2025 03:00:15.401 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:00:36.184 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:05:34.669 pm [http-nio-8082-exec-4]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:06:55.605 pm [http-nio-8082-exec-7]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:06:56.807 pm [http-nio-8082-exec-8]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:06:57.929 pm [http-nio-8082-exec-9]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:06:59.112 pm [http-nio-8082-exec-10]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:07:01.097 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:07:02.569 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:07:03.916 pm [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:07:05.150 pm [http-nio-8082-exec-4]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:07:06.463 pm [http-nio-8082-exec-5]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:07:07.851 pm [http-nio-8082-exec-6]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:10:04.337 pm [http-nio-8082-exec-9]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:10:05.647 pm [http-nio-8082-exec-10]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:10:06.739 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:10:07.915 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:10:08.987 pm [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:10:09.915 pm [http-nio-8082-exec-4]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:10:10.910 pm [http-nio-8082-exec-5]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:10:12.773 pm [http-nio-8082-exec-6]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:11:06.380 pm [http-nio-8082-exec-7]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:11:08.460 pm [http-nio-8082-exec-8]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:11:10.328 pm [http-nio-8082-exec-9]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:11:12.612 pm [http-nio-8082-exec-10]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:11:15.207 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:11:17.258 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:06.637 pm [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:08.010 pm [http-nio-8082-exec-4]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:10.486 pm [http-nio-8082-exec-5]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:13.049 pm [http-nio-8082-exec-6]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:15.733 pm [http-nio-8082-exec-7]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:18.553 pm [http-nio-8082-exec-8]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:21.042 pm [http-nio-8082-exec-9]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:23.832 pm [http-nio-8082-exec-10]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:26.113 pm [http-nio-8082-exec-1]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:28.667 pm [http-nio-8082-exec-2]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
+[INFO ] 17-06-2025 03:14:31.026 pm [http-nio-8082-exec-3]  com.ve.userservice.service.UserServiceImpl - Fetching user by ID: 8
